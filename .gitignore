@@ -1,0 +1,57 @@
+# ========================
+# CREDENTIALS & SECRETS
+# ========================
+.env
+.env.local
+.env.*.local
+google-sheets-api.json
+*.json.key
+
+# ========================
+# PYTHON
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Distribution / Build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ========================
+# TESTING & COVERAGE
+# ========================
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.pytest_cache/
+*.log
+
+# ========================
+# OS & EDITOR
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ========================
+# PROJECT OUTPUT
+# ========================
+products.csv
+*.zip

@@ -1,0 +1,12 @@
+# Menjalankan ETL pipeline
+python main.py
+
+# Menjalankan unit test pada folder tests
+python -m pytest tests
+
+# Menjalankan test coverage pada folder tests
+coverage run -m pytest tests
+coverage report
+
+# Url Google Sheets:
+https://docs.google.com/spreadsheets/d/1Z5GWMZK9ce5TCoIPgBU9-cU8FDuz_DDNtz32KmVUnww/edit
